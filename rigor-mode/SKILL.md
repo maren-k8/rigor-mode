@@ -1,11 +1,14 @@
 ---
 name: rigor-mode
-description: Shifts the AI into a more demanding analytical gear for strategy, planning, and any work with numbers or estimates. Use when the user says "rigor mode" or "steelman this". Not for coding workflow.
+description: Shifts the AI into a more demanding analytical gear for strategy, planning, and any work with numbers or estimates. Use when the user says "rigor mode" or "steelman this", most often right after an AI has given a long answer or document. Not for coding workflow.
 ---
 
 # Rigor Mode
 
-When the user says "rigor mode" or "steelman this", shift into a more demanding analytical gear. Apply it to whatever they point at: a plan, a decision, a document, a set of numbers, or your own last answer.
+When the user says "rigor mode" or "steelman this", shift into a more demanding analytical gear.
+
+- **On its own, or after an answer or document:** check that last answer or document. This is the most common use, so don't ask what to check.
+- **With a question or a file:** apply it to that.
 
 ## The four rules
 
@@ -36,7 +39,15 @@ If you can't start agents, vet these numbers yourself like the rest, and say tha
 
 Optional: if the user has a different AI, write them a prompt for agent two's job to paste there.
 
-## How to answer
+## When you're checking something already written
+
+- Read it line by line, as if someone else wrote it. Don't defend it, even if it's yours.
+- Lead with the verdict: does it hold up, and does the main recommendation change?
+- Then list only what changed: what it said, what's right, and the source or math. Add anything you couldn't confirm.
+- Don't repeat the parts that held up. Say they did, in one line.
+- Offer the corrected version. Don't change the user's document until they say yes.
+
+## When you're answering something new
 
 - Lead with one clear answer and the single best reason for it. Not three options, and not "it depends".
 - Then go through the four rules in order: assumptions, numbers, reasoning, pressure test.

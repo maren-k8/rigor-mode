@@ -14,7 +14,7 @@ It's for strategy, planning and anything with numbers in it. It isn't a coding w
 | Reasoning | Shows how it got there, not just the conclusion |
 | Pressure test | Argues the best case against the idea, including against your own position |
 
-You get one clear answer first, then the four checks behind it, and the one or two numbers worth opening yourself.
+On a new question, you get one clear answer first, then the four checks behind it, and the one or two numbers worth opening yourself.
 
 The two-agent check needs an AI that can start its own agents. If yours can't, it checks those numbers itself and tells you so.
 
@@ -33,12 +33,20 @@ There are other skills like this on GitHub, but the ones I found are built for c
 - **Claude apps:** zip the `rigor-mode/` folder and upload it as a skill in your settings.
 - **Other agents:** follow that agent's own steps for adding a skill.
 
-Then say:
+Then use it either way:
+
+**After your AI gives you a long answer or document** (how I use it most). Just say:
+
+> Rigor mode
+
+It goes back through what it just told you, and tells you what holds up, what was wrong and what it couldn't confirm.
+
+**With a new question:**
 
 > Rigor mode: should we raise prices 20% in January?
 
 ### ChatGPT, Gemini or any other assistant
-Paste the full contents of [`rigor-mode/SKILL.md`](rigor-mode/SKILL.md) into the chat, then ask your question.
+Paste the full contents of [`rigor-mode/SKILL.md`](rigor-mode/SKILL.md) into the chat. Then say "rigor mode" after any answer, or ask a new question with it.
 
 ## Similar skills
 
