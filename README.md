@@ -10,16 +10,19 @@ It's for strategy, planning and anything with numbers in it. It isn't a coding w
 |---|---|
 | Assumptions | States every one it's making |
 | Numbers | Vets each one two to three times, and flags any it isn't certain about |
+| Biggest numbers | Sends two fresh AI agents to check the ones that could change the answer. One opens the source. The other never sees the number and works it out from scratch |
 | Reasoning | Shows how it got there, not just the conclusion |
 | Pressure test | Argues the best case against the idea, including against your own position |
 
-You get one clear answer first, then the four checks behind it.
+You get one clear answer first, then the four checks behind it, and the one or two numbers worth opening yourself.
+
+The two-agent check needs an AI that can start its own agents. If yours can't, it checks those numbers itself and tells you so.
 
 ## Why mine exists
 
 I wanted my AI to check its own thinking before it gave me an answer, instead of handing me something soft that hedges everything. So I wrote down four rules I could turn on with two words: "rigor mode".
 
-There are other skills like this on GitHub, but the ones I found are built for code, or are much longer, or only do the steelman part. Mine is short, and it's for strategy, planning and numbers - it checks every number two to three times, and tells you which ones it isn't sure about.
+There are other skills like this on GitHub, but the ones I found are built for code, or are longer, or only do the steelman part. Mine is short, and it's for strategy, planning and numbers - it checks every number two to three times, has two fresh agents check the ones that matter most, and tells you which ones it isn't sure about.
 
 - Maren Kate
 
