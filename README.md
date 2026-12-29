@@ -31,6 +31,7 @@ There are other skills like this on GitHub, but the ones I found are built for c
 Mostly after my AI has already given me something, and before I act on it:
 
 - **On its suggestions.** It found cited studies that were overstated, wording a new visitor wouldn't understand, a feature that didn't work the way the plan assumed, and copy that was set to go live too early.
+- **On a recommendation, when I have a simpler idea.** I pitch mine and ask it to rigor mode its own. It found its advice rested on a wrong assumption, switched its answer, and cut a five-step sign-up to two. It also told me what we'd give up.
 - **On a whole website, before publishing.** It checked every page, found a wrong number, and listed the claims it couldn't confirm.
 
 ## Use it
