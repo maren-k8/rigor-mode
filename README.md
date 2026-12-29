@@ -22,17 +22,27 @@ The two-agent check needs an AI that can start its own agents. If yours can't, i
 
 I wanted my AI to check its own thinking before it gave me an answer, instead of handing me something soft that hedges everything. So I wrote down four rules I could turn on with two words: "rigor mode".
 
-There are other skills like this on GitHub, but the ones I found are built for code, or are longer, or only do the steelman part. Mine is short, and it's for strategy, planning and numbers - it checks every number two to three times, has two fresh agents check the ones that matter most, and tells you which ones it isn't sure about.
+There are other skills like this on GitHub, but the ones I found are built for code, or take a lot of steps, or only do one part of this. Mine is four rules, and it's for strategy, planning and numbers - it checks every number two to three times, has two fresh agents check the ones that matter most, and tells you which ones it isn't sure about.
 
 - Maren Kate
 
 ## When I use it
 
-Mostly after my AI has already given me something, and before I act on it:
+Mostly after my AI has already given me something, and before I act on it or share it. These are real examples:
 
-- **On its suggestions.** It found cited studies that were overstated, wording a new visitor wouldn't understand, a feature that didn't work the way the plan assumed, and copy that was set to go live too early.
-- **On a recommendation, when I have a simpler idea.** I pitch mine and ask it to rigor mode its own. It found its advice rested on a wrong assumption, switched its answer, and cut a five-step sign-up to two. It also told me what we'd give up.
-- **On a whole website, before publishing.** It checked every page, found a wrong number, and listed the claims it couldn't confirm.
+| When | What I say | What it has caught |
+|---|---|---|
+| Before I share a deck or pitch | "rigor mode the document as is - do not change anything" | Growth math that didn't work, guessed numbers, and a "nobody has this" claim that was overstated |
+| When I want every claim scored | "rigor mode every # claim, data point and source", with a confidence score as a % on each | The main argument scored only 55% |
+| Before I publish a draft | "rigor mode your sources, and then confirm" | One company's results written up as a general fact, and a quarterly number written up as a yearly one |
+| Before I take its advice | Just "RIGOR MODE", or "rigor mode your suggestions" | A competitor comparison that was wrong, and studies that were overstated |
+| When I have a simpler idea | I pitch mine, then "rigor mode your suggestion" | Its advice rested on a wrong assumption. A five-step sign-up became two |
+| On a design | "rigor mode: how does this dashboard line up with", then name real apps | A wrong warning color, and a limit that was its own mistake |
+| On a whole website | "rigor mode the entire site" | A wrong number, and claims it couldn't confirm |
+
+I also use it from the start when I need stats, so it finds the original source for each one.
+
+**It isn't always right.** Once it switched its pick, then switched back when I told it something it didn't know. If it asks you a question, answer it.
 
 ## Use it
 

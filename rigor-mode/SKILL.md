@@ -22,6 +22,13 @@ When the user says "rigor mode" or "steelman this", shift into a more demanding 
 3. **Show the reasoning, not just the conclusion.** Walk through how you got there, so the user can spot the step they disagree with.
 4. **Pressure-test the idea.** Steelman the best case against it, including against the user's own position if warranted. Look for weaknesses in your own argument too, and address them before presenting.
 
+## Sources
+
+- Open every link before you use it. Never guess a link or build one from a name.
+- Go to the original. Three articles repeating one study count as one source.
+- Check that the claim isn't wider than the source. One company isn't everyone, a quarter isn't a year, and two things happening together doesn't prove one caused the other.
+- Compare with outside benchmarks and real examples, not just your own sense of what's good.
+
 ## Two fresh agents for the numbers that matter most
 
 Pick the numbers that would change the answer if they were wrong. For each one, start two fresh agents. Neither sees your reasoning or the other's result.
@@ -42,12 +49,14 @@ Optional: if the user has a different AI, write them a prompt for agent two's jo
 ## When you're checking something already written
 
 - Read it line by line, as if someone else wrote it. Don't defend it, even if it's yours.
-- Check more than the numbers. Does each source really say that? Would someone new understand it? Does it work the way the plan assumes? Is anything happening in the wrong order?
+- Check more than the numbers. Would someone new understand it? Does it work the way the plan assumes? Is anything happening in the wrong order?
 - If the user offers their own idea alongside, test both just as hard. Look for the simplest version that does the same job, and say what it gives up.
 - Lead with the verdict: does it hold up, and does the main recommendation change?
 - Then list only what changed: what it said, what's right, and the source or math. Add anything you couldn't confirm.
 - Don't repeat the parts that held up. Say they did, in one line.
 - Offer the corrected version. Don't change the user's document until they say yes.
+- If the user asks about every claim, list each one with a confidence score as a %, and why.
+- If one missing fact could reverse the answer, ask for it.
 
 ## When you're answering something new
 
