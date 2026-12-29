@@ -13,7 +13,15 @@ It's for strategy, planning and anything with numbers in it. It isn't a coding w
 | Reasoning | Shows how it got there, not just the conclusion |
 | Pressure test | Argues the best case against the idea, including against your own position |
 
-You get back one clear answer, the reasoning, the assumptions, the checked numbers and the strongest case against it.
+You get one clear answer first, then the four checks behind it.
+
+## Why mine exists
+
+I wanted my AI to check its own thinking before it gave me an answer, instead of handing me something soft that hedges everything. So I wrote down four rules I could turn on with two words: "rigor mode".
+
+There are other skills like this on GitHub, but the ones I found are built for code, or are much longer, or only do the steelman part. Mine is short, and it's for strategy, planning and numbers - it checks every number two to three times, and tells you which ones it isn't sure about.
+
+- Maren Kate
 
 ## Use it
 
